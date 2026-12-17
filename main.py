@@ -1,7 +1,7 @@
 """Write a self-incriminating bug report subject line to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "Bug: self-checkout keeps calling an attendant whenever I scan my steak as an onion"
+ENTRY = "Bug: screen time says 5 hours a day \u2014 impossible, I only use my phone on the toilet"
 
 
 def main():
